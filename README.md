@@ -2,7 +2,7 @@
 
 **Data Analyst · London, UK**
 
-I use SQL, Power BI and Excel to answer questions about sales and employee turnover. I also use n8n to build AI assistants for travel planning and email support.
+I use SQL, Power BI and Excel to answer questions about sales and employee turnover. I use n8n to clean customer records and build AI assistants for travel planning and email support.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/kaniz-masuma-72a24541/)
 
@@ -26,6 +26,7 @@ I use SQL, Power BI and Excel to answer questions about sales and employee turno
 | --- | --- | --- |
 | [AI Travel Assistant](https://github.com/KanizMasuma/ai-travel-assistant) | n8n, MCP, OpenAI | After a traveller asks about Paris, the assistant remembers the city when they ask where to eat. Six tools cover weather, places and currency rates. |
 | [Email Support with Human Approval](https://github.com/KanizMasuma/rag-email-support) | n8n, Gmail, OpenAI, Pinecone | The assistant retrieves a returns policy, drafts a reply and flags unanswered questions for a reviewer. A person decides whether to send the reply. |
+| [Excel Customer Data Cleaning](https://github.com/KanizMasuma/excel-data-cleaning-n8n) | n8n, JavaScript, Excel | The workflow standardises phone numbers before looking for duplicates. In an eight-row test, three records failed validation, two were duplicates and three were kept. |
 
 ## How I check my work
 
