@@ -2,7 +2,7 @@
 
 **Data Analyst · London, UK**
 
-I use SQL, Power BI and Excel to answer questions about sales and employee turnover. I also build AI assistants with n8n and automate routine checks with Python.
+I use SQL, Power BI and Excel to answer questions about sales and employee turnover. I also use n8n to build AI assistants for travel planning and email support.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/kaniz-masuma-72a24541/)
 
@@ -26,7 +26,6 @@ I use SQL, Power BI and Excel to answer questions about sales and employee turno
 | --- | --- | --- |
 | [AI Travel Assistant](https://github.com/KanizMasuma/ai-travel-assistant) | n8n, MCP, OpenAI | After a traveller asks about Paris, the assistant remembers the city when they ask where to eat. Six tools cover weather, places and currency rates. |
 | [Email Support with Human Approval](https://github.com/KanizMasuma/rag-email-support) | n8n, Gmail, OpenAI, Pinecone | The assistant retrieves a returns policy, drafts a reply and flags unanswered questions for a reviewer. A person decides whether to send the reply. |
-| [Real Estate Lead Triage](https://github.com/KanizMasuma/real-estate-lead-triage) | Python, Google Sheets | The script checks budgets and listing availability, explains each priority and flags enquiries for AI-assisted follow-up drafts. The example uses fictional data. |
 
 ## How I check my work
 
